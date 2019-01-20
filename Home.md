@@ -7,4 +7,4 @@
 | | [danger/danger-plugin-template](https://github.com/danger/danger-plugin-template) |
 | | [duck8823/danger-slack](https://github.com/duck8823/danger-slack) |
 | | [dbgrandi/danger-prose](https://github.com/dbgrandi/danger-prose) |
-
+| | [leonhartX/danger-lgtm](https://github.com/leonhartX/danger-lgtm) |
